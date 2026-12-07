@@ -40,7 +40,8 @@ Once logged in (`>>>` prompt), you can use the following commands:
 | `exit` | Safely shut down and exit the OS. | `exit` |
 
 ---
-
+<a href="kernel.exe">Download<a>
+<a href="kernel.py">Download Code (Open in VS Code)<a>
 <p align="center">
   <b>Python OS</b>
 </p>
