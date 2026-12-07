@@ -1,6 +1,3 @@
-<img width="393" height="175" alt="image" src="https://github.com/user-attachments/assets/34590d61-266e-44fd-96e2-c37b6505921b" />
-<img width="786" height="349" alt="image" src="https://github.com/user-attachments/assets/49b352af-f807-41f7-8cda-0078dcd9c058" />
-
 # ◈ Python OS
 
 Welcome to **Python OS**, a lightweight command-line operating system kernel. Please read the instructions below before booting the system.
@@ -48,3 +45,5 @@ Once logged in (`>>>` prompt), you can use the following commands:
 <p align="center">
   <b>Python OS</b>
 </p>
+<img width="393" height="175" alt="image" src="https://github.com/user-attachments/assets/34590d61-266e-44fd-96e2-c37b6505921b" />
+<img width="786" height="349" alt="image" src="https://github.com/user-attachments/assets/49b352af-f807-41f7-8cda-0078dcd9c058" />
