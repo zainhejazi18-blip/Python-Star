@@ -3,7 +3,6 @@
 Welcome to **Python OS**, a lightweight command-line operating system kernel. Please read the instructions below before booting the system.
 
 ---
-
 ## 🔐 1. Default Login Credentials
 
 To access the system as an administrator, use the following default credentials:
