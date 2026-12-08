@@ -42,7 +42,7 @@ Once logged in (`>>>` prompt), you can use the following commands:
 ---
 <a href="kernel.exe">Download<a>
 <a href="kernel.py">Download Code (Open in VS Code)<a>
-<a href="https://github.com/zainhejazi18-blip/Python-Star/edit/main/README.md">Open in GitHub!<a>
+<a href="https://github.com/zainhejazi18-blip/Python-Star">Open in GitHub!<a>
 <p align="center">
   <b>Python OS</b>
 </p>
